@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Placeholder domain: replace with the live domain at deployment. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cm-signboard-directory.github.io/index.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/newsroom.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/press-release.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/service.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/cost.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/process.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/designs.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/faq.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/all-stacks.html</loc></url>
-  <url><loc>https://cm-signboard-directory.github.io/contact.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/index.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/service.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/cost.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/process.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/designs.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/faq.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/newsroom.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/lit-sign-board-evening-test.html</loc></url>
+  <url><loc>https://custommakory.github.io/custommakory-directory/contact.html</loc></url>
 </urlset>

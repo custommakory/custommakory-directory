@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cm-signboard-directory.github.io/sitemap.xml
+Sitemap: https://custommakory.github.io/custommakory-directory/sitemap.xml
